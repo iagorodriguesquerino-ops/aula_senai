@@ -3,8 +3,9 @@ import java.util.Scanner;
 public class MeuPrograma {
 
     public static void main(String[] args) {
+        // Nova versao
     Double preco;
-    Double quantidade; 
+    Double quantidade;
     Double total;
     
     Scanner scanner = new Scanner(System.in);
